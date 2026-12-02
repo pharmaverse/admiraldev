@@ -519,6 +519,10 @@ capture_output <- function(expr, srcref = NULL, expected_cnds = NULL, env = call
       sink(type = "message") # nolint
     }
     close(con)
+    file_bytes <- readBin(temp_file, "raw", n = file.info(temp_file)$size)
+    if (length(file_bytes) > 0 && tail(file_bytes, 1) != as.raw(0x0a)) {
+      cat("\n", file = temp_file, append = TRUE)
+    }
     result <- readLines(temp_file) %>%
       # remove R and ANSI escape sequences
       str_remove_all("\\033([A-Z-a-z0-9]+;|[A-Za-z])")
