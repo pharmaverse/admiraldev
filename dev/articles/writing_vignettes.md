@@ -162,7 +162,7 @@ The following markdown text will render as follows:
 
     [^1]: Cool note about the example.
 
-Here is an example [¹](#fn1)
+Here is an example [^1]
 
 ##### Conventions for ADaM Workflow
 
@@ -216,6 +216,4 @@ For vignettes describing an ADaM workflow,
   required for any derivation are merged to the dataset after the last
   derivation.
 
-------------------------------------------------------------------------
-
-1.  Cool note about the example.
+[^1]: Cool note about the example.
