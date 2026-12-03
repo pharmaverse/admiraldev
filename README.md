@@ -51,7 +51,7 @@ release of `{admiral}`. You can find the release schedule for
 
 ## Acknowledgments
 
-Along with the authors and contributors, thanks to the following people for their
+Along with the authors, thanks to the following people for their
 sustained contributions to the core development team:
 
 Ross Farrugia, Thomas Neitmann, Daniel Sjoberg, Stefan Thoma, Kangjie Zhang, 
