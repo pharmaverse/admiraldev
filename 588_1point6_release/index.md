@@ -54,5 +54,5 @@ packages
 Along with the authors, thanks to the following people for their
 sustained contributions to the core development team:
 
-Ross Farrugia, Thomas Neitmann, Daniel Sjoberg, Stefan Thoma, Kangjie
-Zhang, and Zelos Zhu.
+Ross Farrugia, Sadchla Mascary, Thomas Neitmann, Eric Simms, Daniel
+Sjoberg, Stefan Thoma, Kangjie Zhang, and Zelos Zhu.

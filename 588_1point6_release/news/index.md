@@ -45,8 +45,11 @@
 
   No functions or arguments in this Phase.
 
-  **Phase 3 (error)** No functions or arguments in this Phase. **Phase 4
-  (removed)**
+  **Phase 3 (error)**
+
+  No functions or arguments in this Phase.
+
+  **Phase 4 (removed)**
 
   No functions or arguments in this Phase.
 
