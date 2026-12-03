@@ -20,7 +20,7 @@ Coverage](https://raw.githubusercontent.com/pharmaverse/admiraldev/badges/main/t
 Functions, tools and documentation for developing core `{admiral}` and
 extension package functions. Most functions in `{admiraldev}` are around
 testing inputs going into functions. There are also additional quality
-of life functions and addins to assist developers of `{admiral}` or
+of life functions to assist developers of `{admiral}` or
 `{admiral}` extension packages, functions to help with rendering
 documentation, Developer Guides on developing function and using GitHub,
 GitHub Actions.
@@ -48,3 +48,12 @@ GitHub use the following code:
 release of `{admiral}`. You can find the release schedule for
 `{admiral}` packages
 [here](https://pharmaverse.github.io/admiral/#release-schedule).
+
+## Acknowledgments
+
+Along with the authors and contributors, thanks to the following people for their
+sustained contributions to the core development team:
+
+Ross Farrugia, Thomas Neitmann, Daniel Sjoberg, Stefan Thoma, Kangjie Zhang, 
+and Zelos Zhu.
+
