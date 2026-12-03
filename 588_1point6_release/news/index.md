@@ -26,7 +26,7 @@
   ([\#583](https://github.com/pharmaverse/admiraldev/issues/583))
 
 - [`capture_output()`](https:/pharmaverse.github.io/admiraldev/588_1point6_release/reference/capture_output.md)
-  now appends a trailing new line to files if it is not present.
+  now appends a trailing new line to outputs if it is not present.
   ([\#586](https://github.com/pharmaverse/admiraldev/issues/586))
 
 ### Breaking Changes
@@ -45,9 +45,8 @@
 
   No functions or arguments in this Phase.
 
-  **Phase 3 (error)**
-
-  **Phase 4 (removed)**
+  **Phase 3 (error)** No functions or arguments in this Phase. **Phase 4
+  (removed)**
 
   No functions or arguments in this Phase.
 

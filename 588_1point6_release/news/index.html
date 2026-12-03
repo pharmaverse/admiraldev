@@ -83,7 +83,7 @@ document.addEventListener("DOMContentLoaded", function () {
 <h3 id="updates-of-existing-functions-1-6-0">Updates of Existing Functions<a class="anchor" aria-label="anchor" href="#updates-of-existing-functions-1-6-0"></a></h3>
 <ul><li><p>The error message of <code><a href="../reference/assert_vars.html">assert_vars()</a></code> now includes a hint to use <code>chr2vars()</code> if a character vector is passed. (<a href="https://github.com/pharmaverse/admiraldev/issues/581" class="external-link">#581</a>)</p></li>
 <li><p><code><a href="../reference/rdx_roclet.html">rdx_roclet()</a></code> now escapes backslashes in the output of <code>@code</code> examples. This prevents Rd code in the output (e.g., <code>\alias{}</code>) from being picked up as Rd markup, which caused “Aliases documented in multiple Rd files” warnings. (<a href="https://github.com/pharmaverse/admiraldev/issues/583" class="external-link">#583</a>)</p></li>
-<li><p><code><a href="../reference/capture_output.html">capture_output()</a></code> now appends a trailing new line to files if it is not present. (<a href="https://github.com/pharmaverse/admiraldev/issues/586" class="external-link">#586</a>)</p></li>
+<li><p><code><a href="../reference/capture_output.html">capture_output()</a></code> now appends a trailing new line to outputs if it is not present. (<a href="https://github.com/pharmaverse/admiraldev/issues/586" class="external-link">#586</a>)</p></li>
 </ul></div>
 <div class="section level3">
 <h3 id="breaking-changes-1-6-0">Breaking Changes<a class="anchor" aria-label="anchor" href="#breaking-changes-1-6-0"></a></h3>
@@ -94,8 +94,7 @@ document.addEventListener("DOMContentLoaded", function () {
 <code><a href="../reference/expr_c.html">expr_c()</a></code> - Please use <code><a href="https://rdrr.io/r/base/c.html" class="external-link">c()</a></code> instead.</li>
 </ul><p><strong>Phase 2 (warning)</strong></p>
 <p>No functions or arguments in this Phase.</p>
-<p><strong>Phase 3 (error)</strong></p>
-<p><strong>Phase 4 (removed)</strong></p>
+<p><strong>Phase 3 (error)</strong> No functions or arguments in this Phase. <strong>Phase 4 (removed)</strong></p>
 <p>No functions or arguments in this Phase.</p>
 </li>
 </ul></div>
