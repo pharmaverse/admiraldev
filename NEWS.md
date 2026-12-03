@@ -14,7 +14,7 @@ if a character vector is passed. (#581)
 prevents Rd code in the output (e.g., `\alias{}`) from being picked up as Rd
 markup, which caused "Aliases documented in multiple Rd files" warnings. (#583)
 
-- `capture_output()` now appends a trailing new line to files if it is not present. (#586)
+- `capture_output()` now appends a trailing new line to outputs if it is not present. (#586)
 
 ## Breaking Changes
 
