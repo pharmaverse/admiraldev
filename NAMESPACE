@@ -190,5 +190,8 @@ importFrom(tidyselect,
   contains,
   vars_select
 )
-importFrom(utils,capture.output)
+importFrom(utils,
+  capture.output,
+  tail
+)
 importFrom(withr,local_options)

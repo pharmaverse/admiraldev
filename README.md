@@ -1,5 +1,3 @@
-<!-- Please do not edit the README.md file as it is auto-generated. Only edit the README.Rmd file -->
-
 # admiraldev <img src="man/figures/logo.png" align="right" alt="" width="120" />
 
 Utility Functions and Development Tools for the Admiral Package Family
@@ -22,7 +20,7 @@ Coverage](https://raw.githubusercontent.com/pharmaverse/admiraldev/badges/main/t
 Functions, tools and documentation for developing core `{admiral}` and
 extension package functions. Most functions in `{admiraldev}` are around
 testing inputs going into functions. There are also additional quality
-of life functions/Addins to assist developers of `{admiral}` or
+of life functions and addins to assist developers of `{admiral}` or
 `{admiral}` extension packages, functions to help with rendering
 documentation, Developer Guides on developing function and using GitHub,
 GitHub Actions.

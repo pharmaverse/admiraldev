@@ -10,7 +10,7 @@
 #'   is_missing is_symbol new_environment parse_expr
 #'   set_names sym syms warn %||%
 #'
-#' @importFrom utils capture.output
+#' @importFrom utils capture.output tail
 #'
 #' @importFrom purrr discard map map2 map_chr map_lgl
 #'   keep list_flatten every
