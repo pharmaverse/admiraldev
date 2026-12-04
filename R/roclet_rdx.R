@@ -420,7 +420,12 @@ admiraldev_environment$capture_output_call_nr <- 0
 #'
 #' @param env The environment in which to evaluate the expression
 #'
-#' @return A character vector of captured output and messages
+#' @return A character vector of captured output and messages.
+#' 
+#' Any R or ASCII escape sequences are removed from the output and messages. In
+#' addition, the unicode character "Box Drawings Light Horizontal" is replaced
+#' with a dash and the unicode character "Heavy Check Mark" is replaced with a
+#' v.
 #'
 #' @keywords documentation
 #'

@@ -38,7 +38,12 @@ Otherwise, an error is issued.
 }}
 }
 \value{
-A character vector of captured output and messages
+A character vector of captured output and messages.
+
+Any R or ASCII escape sequences are removed from the output and messages. In
+addition, the unicode character "Box Drawings Light Horizontal" is replaced
+with a dash and the unicode character "Heavy Check Mark" is replaced with a
+v.
 }
 \description{
 The function captures both output and expected messages from an R expression.
