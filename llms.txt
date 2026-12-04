@@ -1,6 +1,6 @@
 # admiraldev
 
-Utility Functions and Development Tools for the Admiral Package Family
+Utility Functions and Development Tools for the {admiral} Package Family
 
 *Explore all the other packages in the [{admiral}
 ecosystem](https://pharmaverse.org/e2eclinical/adam/) to learn more
