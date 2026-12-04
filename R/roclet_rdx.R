@@ -420,7 +420,12 @@ admiraldev_environment$capture_output_call_nr <- 0
 #'
 #' @param env The environment in which to evaluate the expression
 #'
-#' @return A character vector of captured output and messages
+#' @return A character vector of captured output and messages.
+#'
+#' Any R or ASCII escape sequences are removed from the output and messages. In
+#' addition, the unicode character "Box Drawings Light Horizontal" is replaced
+#' with a dash and the unicode character "Heavy Check Mark" is replaced with a
+#' v.
 #'
 #' @keywords documentation
 #'
@@ -525,7 +530,11 @@ capture_output <- function(expr, srcref = NULL, expected_cnds = NULL, env = call
     }
     result <- readLines(temp_file) %>%
       # remove R and ANSI escape sequences
-      str_remove_all("\\033([A-Z-a-z0-9]+;|[A-Za-z])")
+      str_remove_all("\\033([A-Z-a-z0-9]+;|[A-Za-z])") %>%
+      # replace uni-code character Box Drawings Light Horizontal with a dash
+      str_replace_all("\u2500", "-") %>%
+      # replace uni-code character Heavy Check Mark with a v
+      str_replace_all("\u2714", "v")
     c(result, messages)
   } else {
     messages
