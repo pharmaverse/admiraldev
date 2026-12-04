@@ -1,3 +1,15 @@
+# admiraldev (development version)
+
+## New Features
+
+## Updates of Existing Functions
+
+## Breaking Changes
+
+## Documentation
+
+## Various
+
 # admiraldev 1.6.1
 
 ## Updates of Existing Functions
