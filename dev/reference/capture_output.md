@@ -55,7 +55,12 @@ capture_output(expr, srcref = NULL, expected_cnds = NULL, env = caller_env())
 
 ## Value
 
-A character vector of captured output and messages
+A character vector of captured output and messages.
+
+Any R or ASCII escape sequences are removed from the output and
+messages. In addition, the unicode character "Box Drawings Light
+Horizontal" is replaced with a dash and the unicode character "Heavy
+Check Mark" is replaced with a v.
 
 ## Examples
 

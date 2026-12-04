@@ -10,6 +10,19 @@
 
 ### Documentation
 
+### Various
+
+## admiraldev 1.6.1
+
+### Updates of Existing Functions
+
+- The
+  [`rdx_roclet()`](https://pharmaverse.github.io/admiraldev/dev/reference/rdx_roclet.md)
+  was updated such that the unicode characters “Box Drawings Light
+  Horizontal” and “Heavy Check Mark” are replaced with “-” and “v”
+  respectively in the output of `@code` examples.
+  ([\#591](https://github.com/pharmaverse/admiraldev/issues/591))
+
 ## admiraldev 1.6.0
 
 CRAN release: 2026-12-03
