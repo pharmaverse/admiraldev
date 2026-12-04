@@ -525,7 +525,11 @@ capture_output <- function(expr, srcref = NULL, expected_cnds = NULL, env = call
     }
     result <- readLines(temp_file) %>%
       # remove R and ANSI escape sequences
-      str_remove_all("\\033([A-Z-a-z0-9]+;|[A-Za-z])")
+      str_remove_all("\\033([A-Z-a-z0-9]+;|[A-Za-z])") %>% 
+      # replace uni-code character Box Drawings Light Horizontal with a dash 
+      str_replace_all("\u2500", "-") %>% 
+      # replace uni-code character Heavy Check Mark with a v
+      str_replace_all("\u2714", "v")
     c(result, messages)
   } else {
     messages
