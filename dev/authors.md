@@ -19,8 +19,6 @@ past.
 
 - **[Jeffrey Dickinson](https://github.com/jeffreyad)**. Author.
 
-- **[Ross Farrugia](https://github.com/rossfarrugia)**. Author.
-
 - **[Fanny Gautier](https://github.com/Fanny-Gautier)**. Author.
   [](https://orcid.org/0009-0004-3581-0131)
 
@@ -45,16 +43,15 @@ past.
 Source:
 [`DESCRIPTION`](https://github.com/pharmaverse/admiraldev/blob/main/DESCRIPTION)
 
-Mancini E, Bundfuss S, Cascone A, Dahnert K, Dickinson J, Farrugia R,
-Gautier F, Hobby L, Miller G, Patil L, Straub B (2026). *admiraldev:
-Utility Functions and Development Tools for the Admiral Package Family*.
-R package version 1.5.0.9008,
-<https://pharmaverse.github.io/admiraldev/>.
+Mancini E, Bundfuss S, Cascone A, Dahnert K, Dickinson J, Gautier F,
+Hobby L, Miller G, Patil L, Straub B (2026). *admiraldev: Utility
+Functions and Development Tools for the Admiral Package Family*. R
+package version 1.6.0.9000, <https://pharmaverse.github.io/admiraldev/>.
 
     @Manual{,
       title = {admiraldev: Utility Functions and Development Tools for the Admiral Package Family},
-      author = {Edoardo Mancini and Stefan Bundfuss and Arianna Cascone and Kristin Dahnert and Jeffrey Dickinson and Ross Farrugia and Fanny Gautier and Liam Hobby and Gordon Miller and Lina Patil and Ben Straub},
+      author = {Edoardo Mancini and Stefan Bundfuss and Arianna Cascone and Kristin Dahnert and Jeffrey Dickinson and Fanny Gautier and Liam Hobby and Gordon Miller and Lina Patil and Ben Straub},
       year = {2026},
-      note = {R package version 1.5.0.9008},
+      note = {R package version 1.6.0.9000},
       url = {https://pharmaverse.github.io/admiraldev/},
     }

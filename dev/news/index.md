@@ -4,10 +4,22 @@
 
 ### New Features
 
-- New roxygen helper
+### Updates of Existing Functions
+
+### Breaking Changes
+
+### Documentation
+
+## admiraldev 1.6.0
+
+CRAN release: 2026-12-03
+
+### New Features
+
+- New
   [`roxygen_float_comparison()`](https://pharmaverse.github.io/admiraldev/dev/reference/roxygen_float_comparison.md)
-  providing standardized text about comparing floating point numbers in
-  conditions.
+  added for writing roxygen docs to provide standardized text about
+  comparing floating point numbers in conditions.
   ([\#578](https://github.com/pharmaverse/admiraldev/issues/578))
 
 ### Updates of Existing Functions
@@ -25,6 +37,10 @@
   warnings.
   ([\#583](https://github.com/pharmaverse/admiraldev/issues/583))
 
+- [`capture_output()`](https://pharmaverse.github.io/admiraldev/dev/reference/capture_output.md)
+  now appends a trailing new line to outputs if it is not present.
+  ([\#586](https://github.com/pharmaverse/admiraldev/issues/586))
+
 ### Breaking Changes
 
 - The following functions are entering the next phase of the
@@ -36,6 +52,18 @@
 
   - [`expr_c()`](https://pharmaverse.github.io/admiraldev/dev/reference/expr_c.md) -
     Please use [`c()`](https://rdrr.io/r/base/c.html) instead.
+
+  **Phase 2 (warning)**
+
+  No functions or arguments in this Phase.
+
+  **Phase 3 (error)**
+
+  No functions or arguments in this Phase.
+
+  **Phase 4 (removed)**
+
+  No functions or arguments in this Phase.
 
 ### Documentation
 
@@ -57,8 +85,8 @@
 
 Developer Notes
 
-- Updated to [roxygen2](https://roxygen2.r-lib.org/) 8.1.0.
-  ([\#573](https://github.com/pharmaverse/admiraldev/issues/573))
+- Updated to [roxygen2](https://roxygen2.r-lib.org/) 8.1.2.
+  ([\#588](https://github.com/pharmaverse/admiraldev/issues/588))
 
 ## admiraldev 1.5.0
 
@@ -202,7 +230,7 @@ CRAN release: 2026-01-14
 
   **Phase 2 (warning)**
 
-  No functions or arguments in this Phase
+  No functions or arguments in this Phase.
 
   **Phase 3 (error)**
 
@@ -222,7 +250,7 @@ CRAN release: 2026-01-14
 
   **Phase 4 (removed)**
 
-  No functions or arguments in this Phase
+  No functions or arguments in this Phase.
 
 ### Documentation
 
@@ -355,15 +383,15 @@ CRAN release: 2025-01-15
 
   **Phase 1 (message)**
 
-  No functions or arguments in this Phase
+  No functions or arguments in this Phase.
 
   **Phase 2 (warning)**
 
-  No functions or arguments in this Phase
+  No functions or arguments in this Phase.
 
   **Phase 3 (error)**
 
-  No functions or arguments in this Phase
+  No functions or arguments in this Phase.
 
   **Phase 4 (removed)**
 

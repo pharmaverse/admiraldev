@@ -27,7 +27,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     <a class="navbar-brand me-2" href="../index.html">admiraldev</a>
 
-    <small class="nav-text text-danger me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="In-development version">1.5.0.9008</small>
+    <small class="nav-text text-danger me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="In-development version">1.6.0.9000</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -77,32 +77,54 @@ document.addEventListener("DOMContentLoaded", function () {
 <h2 class="pkg-version" data-toc-text="development version" id="admiraldev-development-version">admiraldev (development version)<a class="anchor" aria-label="anchor" href="#admiraldev-development-version"></a></h2>
 <div class="section level3">
 <h3 id="new-features-development-version">New Features<a class="anchor" aria-label="anchor" href="#new-features-development-version"></a></h3>
-<ul><li>New roxygen helper <code><a href="../reference/roxygen_float_comparison.html">roxygen_float_comparison()</a></code> providing standardized text about comparing floating point numbers in conditions. (<a href="https://github.com/pharmaverse/admiraldev/issues/578" class="external-link">#578</a>)</li>
-</ul></div>
+</div>
 <div class="section level3">
 <h3 id="updates-of-existing-functions-development-version">Updates of Existing Functions<a class="anchor" aria-label="anchor" href="#updates-of-existing-functions-development-version"></a></h3>
-<ul><li><p>The error message of <code><a href="../reference/assert_vars.html">assert_vars()</a></code> now includes a hint to use <code>chr2vars()</code> if a character vector is passed. (<a href="https://github.com/pharmaverse/admiraldev/issues/581" class="external-link">#581</a>)</p></li>
-<li><p><code><a href="../reference/rdx_roclet.html">rdx_roclet()</a></code> now escapes backslashes in the output of <code>@code</code> examples. This prevents Rd code in the output (e.g., <code>\alias{}</code>) from being picked up as Rd markup, which caused “Aliases documented in multiple Rd files” warnings. (<a href="https://github.com/pharmaverse/admiraldev/issues/583" class="external-link">#583</a>)</p></li>
-</ul></div>
+</div>
 <div class="section level3">
 <h3 id="breaking-changes-development-version">Breaking Changes<a class="anchor" aria-label="anchor" href="#breaking-changes-development-version"></a></h3>
+</div>
+<div class="section level3">
+<h3 id="documentation-development-version">Documentation<a class="anchor" aria-label="anchor" href="#documentation-development-version"></a></h3>
+</div>
+</div>
+    <div class="section level2">
+<h2 class="pkg-version" data-toc-text="1.6.0" id="admiraldev-160">admiraldev 1.6.0<a class="anchor" aria-label="anchor" href="#admiraldev-160"></a></h2><p class="text-muted">CRAN release: 2026-12-03</p>
+<div class="section level3">
+<h3 id="new-features-1-6-0">New Features<a class="anchor" aria-label="anchor" href="#new-features-1-6-0"></a></h3>
+<ul><li>New <code><a href="../reference/roxygen_float_comparison.html">roxygen_float_comparison()</a></code> added for writing roxygen docs to provide standardized text about comparing floating point numbers in conditions. (<a href="https://github.com/pharmaverse/admiraldev/issues/578" class="external-link">#578</a>)</li>
+</ul></div>
+<div class="section level3">
+<h3 id="updates-of-existing-functions-1-6-0">Updates of Existing Functions<a class="anchor" aria-label="anchor" href="#updates-of-existing-functions-1-6-0"></a></h3>
+<ul><li><p>The error message of <code><a href="../reference/assert_vars.html">assert_vars()</a></code> now includes a hint to use <code>chr2vars()</code> if a character vector is passed. (<a href="https://github.com/pharmaverse/admiraldev/issues/581" class="external-link">#581</a>)</p></li>
+<li><p><code><a href="../reference/rdx_roclet.html">rdx_roclet()</a></code> now escapes backslashes in the output of <code>@code</code> examples. This prevents Rd code in the output (e.g., <code>\alias{}</code>) from being picked up as Rd markup, which caused “Aliases documented in multiple Rd files” warnings. (<a href="https://github.com/pharmaverse/admiraldev/issues/583" class="external-link">#583</a>)</p></li>
+<li><p><code><a href="../reference/capture_output.html">capture_output()</a></code> now appends a trailing new line to outputs if it is not present. (<a href="https://github.com/pharmaverse/admiraldev/issues/586" class="external-link">#586</a>)</p></li>
+</ul></div>
+<div class="section level3">
+<h3 id="breaking-changes-1-6-0">Breaking Changes<a class="anchor" aria-label="anchor" href="#breaking-changes-1-6-0"></a></h3>
 <ul><li>
 <p>The following functions are entering the next phase of the <a href="https://pharmaverse.github.io/admiraldev/articles/programming_strategy.html#deprecation">deprecation process</a>: (<a href="https://github.com/pharmaverse/admiraldev/issues/574" class="external-link">#574</a>)</p>
 <p><strong>Phase 1 (message)</strong></p>
 <ul><li>
 <code><a href="../reference/expr_c.html">expr_c()</a></code> - Please use <code><a href="https://rdrr.io/r/base/c.html" class="external-link">c()</a></code> instead.</li>
-</ul></li>
+</ul><p><strong>Phase 2 (warning)</strong></p>
+<p>No functions or arguments in this Phase.</p>
+<p><strong>Phase 3 (error)</strong></p>
+<p>No functions or arguments in this Phase.</p>
+<p><strong>Phase 4 (removed)</strong></p>
+<p>No functions or arguments in this Phase.</p>
+</li>
 </ul></div>
 <div class="section level3">
-<h3 id="documentation-development-version">Documentation<a class="anchor" aria-label="anchor" href="#documentation-development-version"></a></h3>
+<h3 id="documentation-1-6-0">Documentation<a class="anchor" aria-label="anchor" href="#documentation-1-6-0"></a></h3>
 <ul><li><p>The “Unit Test Guidance” vignette was updated to include a section about how to properly test errors and warnings using <code><a href="https://testthat.r-lib.org/reference/expect_snapshot.html" class="external-link">testthat::expect_snapshot()</a></code> or the <code>class</code> argument of <code><a href="https://testthat.r-lib.org/reference/expect_error.html" class="external-link">testthat::expect_error()</a></code>/<code><a href="https://testthat.r-lib.org/reference/expect_error.html" class="external-link">testthat::expect_warning()</a></code>. (<a href="https://github.com/pharmaverse/admiraldev/issues/479" class="external-link">#479</a>)</p></li>
 <li><p>The <a href="https://pharmaverse.github.io/admiral/" class="external-link">admiral</a> manifesto was moved from the <a href="https://pharmaverse.github.io/admiral/" class="external-link">admiral</a> package README to <a href="https://pharmaverse.github.io/admiraldev/">admiraldev</a>. It is accessible through the “Developer Guides” section of the navigation bar. (<a href="https://github.com/pharmaverse/admiraldev/issues/575" class="external-link">#575</a>)</p></li>
 </ul></div>
 <div class="section level3">
-<h3 id="various-development-version">Various<a class="anchor" aria-label="anchor" href="#various-development-version"></a></h3>
+<h3 id="various-1-6-0">Various<a class="anchor" aria-label="anchor" href="#various-1-6-0"></a></h3>
 <details><summary>
 Developer Notes
-</summary><ul><li>Updated to <a href="https://roxygen2.r-lib.org/" class="external-link">roxygen2</a> 8.1.0. (<a href="https://github.com/pharmaverse/admiraldev/issues/573" class="external-link">#573</a>)</li>
+</summary><ul><li>Updated to <a href="https://roxygen2.r-lib.org/" class="external-link">roxygen2</a> 8.1.2. (<a href="https://github.com/pharmaverse/admiraldev/issues/588" class="external-link">#588</a>)</li>
 </ul></details></div>
 </div>
     <div class="section level2">
@@ -167,7 +189,7 @@ Developer Notes
 <li>
 <code><a href="../reference/valid_time_units.html">valid_time_units()</a></code> - Please get in touch if you are using this function!</li>
 </ul><p><strong>Phase 2 (warning)</strong></p>
-<p>No functions or arguments in this Phase</p>
+<p>No functions or arguments in this Phase.</p>
 <p><strong>Phase 3 (error)</strong></p>
 <ul><li>
 <code><a href="../reference/arg_name.html">arg_name()</a></code> - Use <code><a href="https://rlang.r-lib.org/reference/caller_arg.html" class="external-link">rlang::caller_arg()</a></code> instead</li>
@@ -181,7 +203,7 @@ Developer Notes
 <code><a href="../reference/friendly_type_of.html">friendly_type_of()</a></code> - Use <code>cli</code> functionality instead, e.g., <code>cli::cli_abort('{.obj_type_friendly {letters}}')</code>
 </li>
 </ul><p><strong>Phase 4 (removed)</strong></p>
-<p>No functions or arguments in this Phase</p>
+<p>No functions or arguments in this Phase.</p>
 </li>
 </ul></div>
 <div class="section level3">
@@ -246,11 +268,11 @@ Developer Notes
 <li>
 <p>The following function arguments are entering the next phase of the <a href="https://pharmaverse.github.io/admiraldev/articles/programming_strategy.html#deprecation">deprecation process</a>: (<a href="https://github.com/pharmaverse/admiraldev/issues/459" class="external-link">#459</a>)</p>
 <p><strong>Phase 1 (message)</strong></p>
-<p>No functions or arguments in this Phase</p>
+<p>No functions or arguments in this Phase.</p>
 <p><strong>Phase 2 (warning)</strong></p>
-<p>No functions or arguments in this Phase</p>
+<p>No functions or arguments in this Phase.</p>
 <p><strong>Phase 3 (error)</strong></p>
-<p>No functions or arguments in this Phase</p>
+<p>No functions or arguments in this Phase.</p>
 <p><strong>Phase 4 (removed)</strong></p>
 <ul><li>The argument <code>quosures</code> was removed in the functions <code>vars2chr(quosures)</code>, <code>replace_values_by_names(quosures)</code>, and <code>get_source_vars(quosures)</code>
 </li>
@@ -508,7 +530,7 @@ Developer Notes
 
 
     <footer><div class="pkgdown-footer-left">
-  <p>Developed by F. Hoffmann-La Roche AG, GlaxoSmithKline LLC, <a href="https://manciniedoardo.github.io/" class="external-link">Edoardo Mancini</a>, <a href="https://github.com/bundfussr" class="external-link">Stefan Bundfuss</a>, <a href="https://arianna-cascone.quarto.pub/" class="external-link">Arianna Cascone</a>, <a href="https://github.com/Kcdahn" class="external-link">Kristin Dahnert</a>, <a href="https://github.com/jeffreyad" class="external-link">Jeffrey Dickinson</a>, <a href="https://github.com/rossfarrugia" class="external-link">Ross Farrugia</a>, <a href="https://github.com/Fanny-Gautier" class="external-link">Fanny Gautier</a>, <a href="https://github.com/LiamHobby" class="external-link">Liam Hobby</a>, <a href="https://github.com/millerg23" class="external-link">Gordon Miller</a>, <a href="https://github.com/Lina2689" class="external-link">Lina Patil</a>, <a href="https://github.com/bms63" class="external-link">Ben Straub</a>.</p>
+  <p>Developed by F. Hoffmann-La Roche AG, GlaxoSmithKline LLC, <a href="https://manciniedoardo.github.io/" class="external-link">Edoardo Mancini</a>, <a href="https://github.com/bundfussr" class="external-link">Stefan Bundfuss</a>, <a href="https://arianna-cascone.quarto.pub/" class="external-link">Arianna Cascone</a>, <a href="https://github.com/Kcdahn" class="external-link">Kristin Dahnert</a>, <a href="https://github.com/jeffreyad" class="external-link">Jeffrey Dickinson</a>, <a href="https://github.com/Fanny-Gautier" class="external-link">Fanny Gautier</a>, <a href="https://github.com/LiamHobby" class="external-link">Liam Hobby</a>, <a href="https://github.com/millerg23" class="external-link">Gordon Miller</a>, <a href="https://github.com/Lina2689" class="external-link">Lina Patil</a>, <a href="https://github.com/bms63" class="external-link">Ben Straub</a>.</p>
 </div>
 
 <div class="pkgdown-footer-right">

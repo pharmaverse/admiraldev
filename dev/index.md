@@ -1,6 +1,6 @@
 # admiraldev
 
-Utility Functions and Development Tools for the Admiral Package Family
+Utility Functions and Development Tools for the {admiral} Package Family
 
 *Explore all the other packages in the [{admiral}
 ecosystem](https://pharmaverse.org/e2eclinical/adam/) to learn more
@@ -13,7 +13,7 @@ Functions, tools and documentation for developing core
 functions. Most functions in
 [admiraldev](https://pharmaverse.github.io/admiraldev/) are around
 testing inputs going into functions. There are also additional quality
-of life functions/Addins to assist developers of
+of life functions to assist developers of
 [admiral](https://pharmaverse.github.io/admiral/) or
 [admiral](https://pharmaverse.github.io/admiral/) extension packages,
 functions to help with rendering documentation, Developer Guides on
@@ -48,3 +48,11 @@ released to CRAN at the same time as an official release of
 release schedule for [admiral](https://pharmaverse.github.io/admiral/)
 packages
 [here](https://pharmaverse.github.io/admiral/#release-schedule).
+
+## Acknowledgments
+
+Along with the authors, thanks to the following people for their
+sustained contributions to the core development team:
+
+Ross Farrugia, Sadchla Mascary, Thomas Neitmann, Eric Simms, Daniel
+Sjoberg, Stefan Thoma, Kangjie Zhang, and Zelos Zhu.
