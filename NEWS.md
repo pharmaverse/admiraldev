@@ -1,9 +1,9 @@
-# admiraldev (development version)
+# admiraldev 1.6.0
 
 ## New Features
 
-- New roxygen helper `roxygen_float_comparison()` providing standardized text about
-comparing floating point numbers in conditions. (#578)
+- New `roxygen_float_comparison()` added for writing roxygen docs to provide standardized 
+text about comparing floating point numbers in conditions. (#578)
 
 ## Updates of Existing Functions
 
@@ -14,20 +14,34 @@ if a character vector is passed. (#581)
 prevents Rd code in the output (e.g., `\alias{}`) from being picked up as Rd
 markup, which caused "Aliases documented in multiple Rd files" warnings. (#583)
 
+- `capture_output()` now appends a trailing new line to outputs if it is not present. (#586)
+
 ## Breaking Changes
 
-- The following functions are entering the next phase of the [deprecation process](https://pharmaverse.github.io/admiraldev/articles/programming_strategy.html#deprecation): (#574)
+- The following functions are entering the next phase of the [deprecation 
+process](https://pharmaverse.github.io/admiraldev/articles/programming_strategy.html#deprecation): (#574)
 
     **Phase 1 (message)**
 
     - `expr_c()` - Please use `c()` instead.
+    
+    **Phase 2 (warning)**
+    
+    No functions or arguments in this Phase.
+    
+    **Phase 3 (error)**
+
+    No functions or arguments in this Phase.
+    
+    **Phase 4 (removed)**
+
+    No functions or arguments in this Phase.
 
 ## Documentation
 
 - The "Unit Test Guidance" vignette was updated to include a section about how to
 properly test errors and warnings using `testthat::expect_snapshot()` or the
 `class` argument of `testthat::expect_error()`/`testthat::expect_warning()`. (#479)
-
 
 - The `{admiral}` manifesto was moved from the `{admiral}` package README to
 `{admiraldev}`. It is accessible through the "Developer Guides" section of the
@@ -38,7 +52,7 @@ navigation bar. (#575)
 <details>
 <summary>Developer Notes</summary>
 
-- Updated to `{roxygen2}` 8.1.0. (#573)
+- Updated to `{roxygen2}` 8.1.2. (#588)
 
 </details>
 
@@ -129,7 +143,7 @@ has been updated from 1.0.5 to 1.1.1. (#530)
   
     **Phase 2 (warning)**
     
-    No functions or arguments in this Phase
+    No functions or arguments in this Phase.
     
     **Phase 3 (error)**
     
@@ -140,7 +154,7 @@ has been updated from 1.0.5 to 1.1.1. (#530)
     
     **Phase 4 (removed)**
 
-    No functions or arguments in this Phase
+    No functions or arguments in this Phase.
 
 ## Documentation
 
@@ -225,15 +239,15 @@ check whether the vector has a specific length. (#473)
 
       **Phase 1 (message)**
       
-      No functions or arguments in this Phase
+      No functions or arguments in this Phase.
 
       **Phase 2 (warning)**
       
-      No functions or arguments in this Phase
+      No functions or arguments in this Phase.
 
       **Phase 3 (error)**
       
-      No functions or arguments in this Phase
+      No functions or arguments in this Phase.
 
       **Phase 4 (removed)**
       - The argument `quosures` was removed in the functions `vars2chr(quosures)`, `replace_values_by_names(quosures)`, and `get_source_vars(quosures)`
