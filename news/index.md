@@ -1,6 +1,86 @@
 # Changelog
 
+## admiraldev 1.6.0
+
+CRAN release: 2026-12-03
+
+### New Features
+
+- New
+  [`roxygen_float_comparison()`](https://pharmaverse.github.io/admiraldev/reference/roxygen_float_comparison.md)
+  added for writing roxygen docs to provide standardized text about
+  comparing floating point numbers in conditions.
+  ([\#578](https://github.com/pharmaverse/admiraldev/issues/578))
+
+### Updates of Existing Functions
+
+- The error message of
+  [`assert_vars()`](https://pharmaverse.github.io/admiraldev/reference/assert_vars.md)
+  now includes a hint to use `chr2vars()` if a character vector is
+  passed.
+  ([\#581](https://github.com/pharmaverse/admiraldev/issues/581))
+
+- [`rdx_roclet()`](https://pharmaverse.github.io/admiraldev/reference/rdx_roclet.md)
+  now escapes backslashes in the output of `@code` examples. This
+  prevents Rd code in the output (e.g., `\alias{}`) from being picked up
+  as Rd markup, which caused “Aliases documented in multiple Rd files”
+  warnings.
+  ([\#583](https://github.com/pharmaverse/admiraldev/issues/583))
+
+- [`capture_output()`](https://pharmaverse.github.io/admiraldev/reference/capture_output.md)
+  now appends a trailing new line to outputs if it is not present.
+  ([\#586](https://github.com/pharmaverse/admiraldev/issues/586))
+
+### Breaking Changes
+
+- The following functions are entering the next phase of the
+  [deprecation
+  process](https://pharmaverse.github.io/admiraldev/articles/programming_strategy.html#deprecation):
+  ([\#574](https://github.com/pharmaverse/admiraldev/issues/574))
+
+  **Phase 1 (message)**
+
+  - [`expr_c()`](https://pharmaverse.github.io/admiraldev/reference/expr_c.md) -
+    Please use [`c()`](https://rdrr.io/r/base/c.html) instead.
+
+  **Phase 2 (warning)**
+
+  No functions or arguments in this Phase.
+
+  **Phase 3 (error)**
+
+  No functions or arguments in this Phase.
+
+  **Phase 4 (removed)**
+
+  No functions or arguments in this Phase.
+
+### Documentation
+
+- The “Unit Test Guidance” vignette was updated to include a section
+  about how to properly test errors and warnings using
+  [`testthat::expect_snapshot()`](https://testthat.r-lib.org/reference/expect_snapshot.html)
+  or the `class` argument of
+  [`testthat::expect_error()`](https://testthat.r-lib.org/reference/expect_error.html)/[`testthat::expect_warning()`](https://testthat.r-lib.org/reference/expect_error.html).
+  ([\#479](https://github.com/pharmaverse/admiraldev/issues/479))
+
+- The [admiral](https://pharmaverse.github.io/admiral/) manifesto was
+  moved from the [admiral](https://pharmaverse.github.io/admiral/)
+  package README to
+  [admiraldev](https://pharmaverse.github.io/admiraldev/). It is
+  accessible through the “Developer Guides” section of the navigation
+  bar. ([\#575](https://github.com/pharmaverse/admiraldev/issues/575))
+
+### Various
+
+Developer Notes
+
+- Updated to [roxygen2](https://roxygen2.r-lib.org/) 8.1.2.
+  ([\#588](https://github.com/pharmaverse/admiraldev/issues/588))
+
 ## admiraldev 1.5.0
+
+CRAN release: 2026-06-10
 
 ### New Features
 
@@ -29,17 +109,12 @@
   `exprs("AVISIT")`”.
   ([\#538](https://github.com/pharmaverse/admiraldev/issues/538))
 
-### Breaking Changes
-
 ### Documentation
 
-- Update to [roxygen2](https://roxygen2.r-lib.org/) 8.0.0.
-  ([\#557](https://github.com/pharmaverse/admiraldev/issues/557))
-
-- Update links in documentation for AI coding `AGENTS.md` files.
+- Updated links in documentation for AI coding `AGENTS.md` files.
   ([\#552](https://github.com/pharmaverse/admiraldev/issues/552))
 
-- Update vignettes for AI coding `AGENTS.md` files.
+- Updated vignettes for AI coding `AGENTS.md` files.
   ([\#545](https://github.com/pharmaverse/admiraldev/issues/545))
 
 - The website navigation bar has been updated to:
@@ -69,11 +144,16 @@
 - Updated existing assertion unit tests.
   ([\#550](https://github.com/pharmaverse/admiraldev/issues/550))
 
+Developer Notes
+
+- Updated to [roxygen2](https://roxygen2.r-lib.org/) 8.0.0.
+  ([\#557](https://github.com/pharmaverse/admiraldev/issues/557))
+
 ## admiraldev 1.4.1
 
 CRAN release: 2026-05-27
 
-- Maintainer switched from Ben Straub to Edoardo Mancini
+- Maintainer switched from Ben Straub to Edoardo Mancini.
 
 ## admiraldev 1.4.0
 
@@ -140,7 +220,7 @@ CRAN release: 2026-01-14
 
   **Phase 2 (warning)**
 
-  No functions or arguments in this Phase
+  No functions or arguments in this Phase.
 
   **Phase 3 (error)**
 
@@ -160,7 +240,7 @@ CRAN release: 2026-01-14
 
   **Phase 4 (removed)**
 
-  No functions or arguments in this Phase
+  No functions or arguments in this Phase.
 
 ### Documentation
 
@@ -293,15 +373,15 @@ CRAN release: 2025-01-15
 
   **Phase 1 (message)**
 
-  No functions or arguments in this Phase
+  No functions or arguments in this Phase.
 
   **Phase 2 (warning)**
 
-  No functions or arguments in this Phase
+  No functions or arguments in this Phase.
 
   **Phase 3 (error)**
 
-  No functions or arguments in this Phase
+  No functions or arguments in this Phase.
 
   **Phase 4 (removed)**
 

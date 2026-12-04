@@ -6,6 +6,7 @@
   Started](https://pharmaverse.github.io/admiraldev/articles/admiraldev.md):
 - [Guidance for git and GitHub
   Usage](https://pharmaverse.github.io/admiraldev/articles/git_usage.md):
+- [Manifesto](https://pharmaverse.github.io/admiraldev/articles/manifesto.md):
 - [Package
   Extensions](https://pharmaverse.github.io/admiraldev/articles/package_extensions.md):
 - [Pull Request Review

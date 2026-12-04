@@ -56,5 +56,6 @@ Other deprecated:
 [`%or%`](https://pharmaverse.github.io/admiraldev/reference/grapes-or-grapes.md),
 [`arg_name()`](https://pharmaverse.github.io/admiraldev/reference/arg_name.md),
 [`enumerate()`](https://pharmaverse.github.io/admiraldev/reference/enumerate.md),
+[`expr_c()`](https://pharmaverse.github.io/admiraldev/reference/expr_c.md),
 [`valid_time_units()`](https://pharmaverse.github.io/admiraldev/reference/valid_time_units.md),
 [`what_is_it()`](https://pharmaverse.github.io/admiraldev/reference/what_is_it.md)

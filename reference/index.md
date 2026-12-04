@@ -125,8 +125,6 @@ Helping your quosure needs
 
 - [`add_suffix_to_vars()`](https://pharmaverse.github.io/admiraldev/reference/add_suffix_to_vars.md)
   : Add a Suffix to Variables in a List of Expressions
-- [`expr_c()`](https://pharmaverse.github.io/admiraldev/reference/expr_c.md)
-  : Concatenate One or More Expressions
 - [`replace_symbol_in_expr()`](https://pharmaverse.github.io/admiraldev/reference/replace_symbol_in_expr.md)
   : Replace Symbols in an Expression
 - [`replace_values_by_names()`](https://pharmaverse.github.io/admiraldev/reference/replace_values_by_names.md)
@@ -162,6 +160,9 @@ Functions for generating documentation
 
 - [`rdx_roclet()`](https://pharmaverse.github.io/admiraldev/reference/rdx_roclet.md)
   : Roclet Extending the Standard rd Roclet
+
+- [`roxygen_float_comparison()`](https://pharmaverse.github.io/admiraldev/reference/roxygen_float_comparison.md)
+  : Standard Text for Floating Point Comparisons in Conditions
 
 - [`roxygen_order_na_handling()`](https://pharmaverse.github.io/admiraldev/reference/roxygen_order_na_handling.md)
   : Standard Text for NA Handling in Sorting Variables
@@ -240,6 +241,8 @@ deprecated:
   **\[deprecated\]** : Extract Argument Name from an Expression
 - [`enumerate()`](https://pharmaverse.github.io/admiraldev/reference/enumerate.md)
   **\[deprecated\]** : Enumerate Multiple Elements
+- [`expr_c()`](https://pharmaverse.github.io/admiraldev/reference/expr_c.md)
+  **\[deprecated\]** : Concatenate One or More Expressions
 - [`friendly_type_of()`](https://pharmaverse.github.io/admiraldev/reference/friendly_type_of.md)
   **\[deprecated\]** : Return English-friendly messaging for
   object-types

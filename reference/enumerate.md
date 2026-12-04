@@ -46,6 +46,7 @@ A `character` vector
 Other deprecated:
 [`%or%`](https://pharmaverse.github.io/admiraldev/reference/grapes-or-grapes.md),
 [`arg_name()`](https://pharmaverse.github.io/admiraldev/reference/arg_name.md),
+[`expr_c()`](https://pharmaverse.github.io/admiraldev/reference/expr_c.md),
 [`friendly_type_of()`](https://pharmaverse.github.io/admiraldev/reference/friendly_type_of.md),
 [`valid_time_units()`](https://pharmaverse.github.io/admiraldev/reference/valid_time_units.md),
 [`what_is_it()`](https://pharmaverse.github.io/admiraldev/reference/what_is_it.md)
