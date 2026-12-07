@@ -1,12 +1,24 @@
-# admiraldev 1.6.1
+# admiraldev (development version)
+
+## New Features
 
 ## Updates of Existing Functions
 
-- The `rdx_roclet()` was updated such that the unicode characters "Box Drawings
-  Light Horizontal" and "Heavy Check Mark" are replaced with "-" and "v"
-  respectively in the output of `@code` examples. (#591)
+- The `rdx_roclet()` was updated such that the unicode character "Heavy
+  Multiplication X" is replaced with "x" in the output of `@code` examples.
+  (#591)
+
+## Breaking Changes
+
+## Documentation
 
 ## Various
+
+<details>
+<summary>Developer Notes</summary>
+
+
+</details>
 
 # admiraldev 1.6.1
 

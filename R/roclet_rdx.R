@@ -534,7 +534,9 @@ capture_output <- function(expr, srcref = NULL, expected_cnds = NULL, env = call
       # replace uni-code character Box Drawings Light Horizontal with a dash
       str_replace_all("\u2500", "-") %>%
       # replace uni-code character Heavy Check Mark with a v
-      str_replace_all("\u2714", "v")
+      str_replace_all("\u2714", "v") %>%
+      # replace uni-code character Heavy Multiplication X with a x
+      str_replace_all("\u2716", "x")
     c(result, messages)
   } else {
     messages
