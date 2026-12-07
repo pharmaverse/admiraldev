@@ -6,13 +6,23 @@
 
 ### Updates of Existing Functions
 
+- The
+  [`rdx_roclet()`](https://pharmaverse.github.io/admiraldev/dev/reference/rdx_roclet.md)
+  was updated such that the unicode character “Heavy Multiplication X”
+  is replaced with “x” in the output of `@code` examples.
+  ([\#591](https://github.com/pharmaverse/admiraldev/issues/591))
+
 ### Breaking Changes
 
 ### Documentation
 
 ### Various
 
+Developer Notes
+
 ## admiraldev 1.6.1
+
+CRAN release: 2026-12-04
 
 ### Updates of Existing Functions
 

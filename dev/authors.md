@@ -46,12 +46,12 @@ Source:
 Mancini E, Bundfuss S, Cascone A, Dahnert K, Dickinson J, Gautier F,
 Hobby L, Miller G, Patil L, Straub B (2026). *admiraldev: Utility
 Functions and Development Tools for the Admiral Package Family*. R
-package version 1.6.1.9000, <https://pharmaverse.github.io/admiraldev/>.
+package version 1.6.1.9001, <https://pharmaverse.github.io/admiraldev/>.
 
     @Manual{,
       title = {admiraldev: Utility Functions and Development Tools for the Admiral Package Family},
       author = {Edoardo Mancini and Stefan Bundfuss and Arianna Cascone and Kristin Dahnert and Jeffrey Dickinson and Fanny Gautier and Liam Hobby and Gordon Miller and Lina Patil and Ben Straub},
       year = {2026},
-      note = {R package version 1.6.1.9000},
+      note = {R package version 1.6.1.9001},
       url = {https://pharmaverse.github.io/admiraldev/},
     }
